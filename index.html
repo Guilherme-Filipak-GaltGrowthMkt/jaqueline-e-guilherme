@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Jaqueline &amp; Guilherme · 21.02.2027</title>
+  <meta name="description" content="Convite de casamento de Jaqueline e Guilherme · domingo, 21 de fevereiro de 2027 · Curitiba/PR" />
+  <meta property="og:title" content="Jaqueline & Guilherme · 21.02.2027" />
+  <meta property="og:description" content="Você faz parte da nossa história. Confirme sua presença." />
+  <meta property="og:image" content="assets/img/fotos/capa-labirinto.jpg" />
+  <meta name="theme-color" content="#fcf8f1" />
+  <link rel="preload" href="assets/fonts/CormorantGaramond[wght].ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="preload" href="assets/img/fotos/capa-labirinto.webp" as="image" />
+  <link rel="preload" href="assets/img/aquarelas/caneta.webp" as="image" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!--
+    Linguagem: papel contínuo, sem blocos. Elementos soltos (.solto) flutuam em camadas com
+    velocidades diferentes (data-vel), entram pelas bordas e se sobrepõem ao conteúdo.
+    O conteúdo (.revela) surge saindo do desfoque. Um caminho pontilhado liga as seções.
+  -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-prato" viewBox="0 0 24 24"><path d="M6 3v7a2 2 0 0 0 2 2v9M10 3v7a2 2 0 0 1-2 2M8 3v6M17 21V3c-2 1-3 4-3 8h3"/></symbol>
+    <symbol id="i-copo" viewBox="0 0 24 24"><path d="M6 3h12l-1.5 17a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1z"/><path d="M6.6 9h10.8"/></symbol>
+    <symbol id="i-igreja" viewBox="0 0 24 24"><path d="M12 2v4M10 4h4M5 21V11l7-5 7 5v10M3 21h18M10 21v-4a2 2 0 0 1 4 0v4"/></symbol>
+    <symbol id="i-taca" viewBox="0 0 24 24"><path d="M8 3h8l-.5 5a3.5 3.5 0 0 1-7 0zM12 11.5V20M8.5 21h7"/></symbol>
+    <symbol id="i-cabide" viewBox="0 0 24 24"><path d="M12 7a2 2 0 1 1 2-2M12 7v2L3 16a1 1 0 0 0 .6 1.8h16.8A1 1 0 0 0 21 16l-9-7"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  </svg>
+
+  <svg class="caminho" id="caminho" aria-hidden="true">
+    <defs><mask id="caminho-mascara"><path id="caminho-revela" fill="none" stroke="#fff" stroke-width="8" /></mask></defs>
+    <path id="caminho-linha" fill="none" mask="url(#caminho-mascara)" />
+  </svg>
+
+  <!-- 1 · Abertura: uma gota cai da pena, pinga no papel e a cor se espalha pela foto -->
+  <header class="capa" id="topo">
+    <div class="capa-palco">
+      <picture class="capa-esboco" aria-hidden="true">
+        <source srcset="assets/img/fotos/capa-labirinto.webp" type="image/webp" />
+        <img src="assets/img/fotos/capa-labirinto.jpg" alt="" />
+      </picture>
+      <div class="capa-cor">
+        <picture>
+          <source srcset="assets/img/fotos/capa-labirinto.webp" type="image/webp" />
+          <img class="capa-foto" src="assets/img/fotos/capa-labirinto.jpg" alt="Jaqueline e Guilherme de mãos dadas num labirinto de sebes" fetchpriority="high" />
+        </picture>
+      </div>
+      <div class="capa-texto">
+        <h1 class="capa-nomes"><span>Jaqueline</span> <em class="amp">&amp;</em> <span>Guilherme</span></h1>
+        <p class="capa-data">21 · 02 · 2027</p>
+      </div>
+      <div class="pena" aria-hidden="true">
+        <img class="caneta" src="assets/img/aquarelas/caneta.webp" alt="" />
+      </div>
+      <span class="gota" aria-hidden="true"></span>
+      <span class="pingo" aria-hidden="true"></span>
+      <img class="capa-nuvem c1" src="assets/img/aquarelas/nuvem-1.webp" alt="" />
+      <img class="capa-nuvem c2" src="assets/img/aquarelas/nuvem-4.webp" alt="" />
+      <a class="rolar" href="#encontro" aria-label="Rolar para continuar">role devagar <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <div class="banco-nuvens" aria-hidden="true"><img data-vel="0.12" src="assets/img/aquarelas/faixa-nuvens.webp" alt="" /></div>
+
+  <main>
+
+    <!-- 2 · O encontro: palco fixo; o casal surge no labirinto, nuvens e folhagem em camadas -->
+    <section class="encontro" id="encontro">
+      <div class="encontro-palco">
+        <p class="poema encontro-texto">
+          Muito antes de se conhecerem,<br />
+          <strong>Deus já cuidava dos detalhes</strong>:<br />
+          preparava <em class="nome">a Jaqueline</em> para o Guilherme<br />
+          e <em class="nome">o Guilherme</em> para a Jaqueline.
+        </p>
+        <div class="encontro-arte">
+          <img class="labirinto-vazio" src="assets/img/aquarelas/encontro-labirinto-vazio.webp" alt="" />
+          <img class="labirinto-casal" src="assets/img/aquarelas/encontro-labirinto.webp" alt="Aquarela: o casal se encontra no centro do labirinto" />
+        </div>
+        <div class="voo voo-encontro" aria-hidden="true">
+          <img class="passaro p1" src="assets/img/aquarelas/passaro-1.webp" alt="" />
+          <img class="passaro p2" src="assets/img/aquarelas/passaro-2.webp" alt="" />
+        </div>
+        <img class="camada nuvem-palco n1" src="assets/img/aquarelas/nuvem-3.webp" alt="" />
+        <img class="camada nuvem-palco n2" src="assets/img/aquarelas/nuvem-4.webp" alt="" />
+        <img class="camada folhagem-frente" src="assets/img/aquarelas/folhagem-frente.webp" alt="" />
+      </div>
+    </section>
+
+    <div class="banco-nuvens espelho" aria-hidden="true"><img data-vel="0.1" src="assets/img/aquarelas/faixa-nuvens.webp" alt="" loading="lazy" /></div>
+
+    <!-- 2b · As mãos: a foto numa janela estreita, as mãos recortadas saem dela e se aproximam -->
+    <section class="cena maos" id="maos">
+      <div class="maos-arte">
+        <img class="maos-janela" src="assets/img/fotos/maos-janela.webp" alt="" loading="lazy" />
+        <img class="mao mao-ele" src="assets/img/fotos/mao-ele.webp" alt="A mão de Guilherme" loading="lazy" />
+        <img class="mao mao-ela" src="assets/img/fotos/mao-ela.webp" alt="estendida para a mão de Jaqueline, quase se tocando" loading="lazy" />
+        <img class="sombra-ramos" src="assets/img/texturas/sombra-ramos.webp" alt="" />
+      </div>
+      <p class="poema revela">
+        Um no outro, encontramos <em class="verde">parceria</em>, <em class="verde">companheirismo</em><br />
+        e um <strong>amor</strong> que escolhemos todos os dias.
+      </p>
+    </section>
+
+    <!-- 3 · O cordão de três dobras -->
+    <section class="cena cordao" id="cordao">
+      <!-- três linhas entram pelas bordas da página, uma de cada vez, e se trançam num cordão (desenhadas pela rolagem) -->
+      <svg class="cordao-linhas" viewBox="0 0 400 460" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fio f1" /><path class="fio f2" /><path class="fio f3" />
+      </svg>
+      <svg data-caminho class="monograma revela" viewBox="138 58 176 246" role="img" aria-label="Monograma J e G">
+        <defs><clipPath id="mono-baixo"><rect x="0" y="196" width="400" height="204" /></clipPath></defs>
+        <text class="letra" x="226" y="246" font-size="250" text-anchor="middle">G</text>
+        <text class="letra corte" x="206" y="222" font-size="250" text-anchor="middle" stroke-width="6">J</text>
+        <text class="letra corte" x="226" y="246" font-size="250" text-anchor="middle" stroke-width="6" clip-path="url(#mono-baixo)">G</text>
+      </svg>
+      <p class="poema revela">
+        Não seremos apenas dois.<br />
+        Seremos <strong>três</strong>:<br />
+        ele, ela, e <em class="verde">Deus no centro de tudo</em>.
+      </p>
+      <blockquote class="versiculo revela">
+        <p>“Melhor é serem dois do que um… o cordão de três dobras não se rebenta com facilidade.”</p>
+        <cite>Eclesiastes 4:9, 12</cite>
+      </blockquote>
+    </section>
+
+    <!-- 4 · O convite: foto que se dissolve no papel, florais na frente -->
+    <section class="cena convite" id="convite">
+      <div class="foto-pincel revela" data-caminho>
+        <picture>
+          <source srcset="assets/img/fotos/convite.webp" type="image/webp" />
+          <img src="assets/img/fotos/convite.jpg" alt="Jaqueline e Guilherme frente a frente, com a luz do sol entre eles" loading="lazy" />
+        </picture>
+        <img class="solto flor-frente" data-vel="0.18" style="--x: -26%; --y: 38%; --w: 56%;" src="assets/img/aquarelas/florais-aquarela-3.webp" alt="" loading="lazy" />
+        <img class="solto flor-frente" data-vel="-0.12" style="--x: 60%; --y: -10%; --w: 58%;" src="assets/img/aquarelas/florais-aquarela-2.webp" alt="" loading="lazy" />
+      </div>
+      <p class="mini revela">Com a bênção de Deus e de seus pais</p>
+      <p class="pais revela"><span>Osvaldo e Carmelita</span><i aria-hidden="true"></i><span>Fernando e Ana Paula</span></p>
+      <p class="poema revela">
+        convidamos você para <strong>celebrar o amor</strong> com a gente, no dia em que diremos <em class="verde">sim</em> diante de Deus e das pessoas que amamos.
+      </p>
+    </section>
+
+    <!-- 5 · A data -->
+    <section class="cena data" id="data">
+      <img class="solto borda-dir" data-vel="0.25" data-entra="dir" style="--y: 86%; --w: 48%;" src="assets/img/aquarelas/florais-aquarela-4.webp" alt="" loading="lazy" />
+      <div data-caminho="meio" class="bloco-data revela" aria-label="Domingo, 21 de fevereiro de 2027">
+        <span class="mini">Fevereiro</span>
+        <div class="linha-data">
+          <span class="lado">Domingo</span>
+          <span class="dia">21</span>
+          <span class="lado">2027</span>
+        </div>
+      </div>
+      <div class="contagem revela" id="contagem">
+        <div><b data-c="dias">--</b><span>dias</span></div>
+        <div><b data-c="horas">--</b><span>horas</span></div>
+        <div><b data-c="min">--</b><span>minutos</span></div>
+      </div>
+      <a class="botao revela" href="#confirmar">Confirmar presença</a>
+    </section>
+
+    <div class="banco-nuvens" aria-hidden="true"><img data-vel="0.12" src="assets/img/aquarelas/faixa-nuvens.webp" alt="" loading="lazy" /></div>
+
+    <!-- 6 · Cerimônia -->
+    <section class="cena cerimonia" id="cerimonia">
+      <div class="igreja-arte revela">
+        <picture>
+          <source srcset="assets/img/igreja-esboco.webp" type="image/webp" />
+          <img class="igreja" src="assets/img/igreja-esboco.png" alt="Esboço da Igreja Adventista do Sétimo Dia Água Verde" loading="lazy" />
+        </picture>
+        <img class="solto flor-igreja-e" data-vel="0.1" src="assets/img/aquarelas/florais-traco-3.webp" alt="" loading="lazy" />
+        <img class="solto flor-igreja-d" data-vel="0.16" src="assets/img/aquarelas/florais-traco-2.webp" alt="" loading="lazy" />
+      </div>
+      <h2 class="titulo revela" data-caminho>Cerimônia</h2>
+      <p class="hora revela">10h00</p>
+      <p class="local revela">
+        <strong>Igreja Adventista do Sétimo Dia Água Verde</strong><br />
+        R. João Antônio Xavier, 718 · Água Verde<br />
+        Curitiba/PR
+      </p>
+      <p class="nota revela">Programe-se para chegar alguns minutinhos antes, para não perder nenhum momento.</p>
+      <a class="botao botao-linha revela" target="_blank" rel="noopener"
+         href="https://www.google.com/maps/search/?api=1&amp;query=Igreja+Adventista+do+S%C3%A9timo+Dia+%C3%81gua+Verde%2C+R.+Jo%C3%A3o+Ant%C3%B4nio+Xavier%2C+718%2C+Curitiba">Ver no mapa</a>
+    </section>
+
+    <!-- 7 · Recepção -->
+    <section class="cena recepcao" id="recepcao">
+      <img class="mesa revela" src="assets/img/aquarelas/mesa-italiana.webp" alt="Aquarela de uma mesa italiana posta, com flores brancas e azuis" loading="lazy" />
+      <h2 class="titulo revela" data-caminho>Recepção</h2>
+      <div class="card revela">
+        <div class="card-topo">
+          <p class="mini">Recepção por adesão</p>
+          <p class="valor">R$ 115 <span>por pessoa</span></p>
+          <p class="pagamento">pago diretamente no restaurante, no dia</p>
+        </div>
+        <ul class="linhas">
+          <li><svg class="ic"><use href="#i-relogio" /></svg><div><b>Logo após a cerimônia</b><span>até as 16h</span></div></li>
+          <li><svg class="ic"><use href="#i-local" /></svg><div><b>Restaurante Dom Antônio · Salão Cristal</b><span>Santa Felicidade · Curitiba/PR</span>
+            <a class="link-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Dom+Ant%C3%B4nio%2C+Santa+Felicidade%2C+Curitiba">ver no mapa</a></div></li>
+          <li><svg class="ic"><use href="#i-prato" /></svg><div><b>Buffet italiano</b><span>massas, risotos, carnes, ave e peixe</span></div></li>
+          <li><svg class="ic"><use href="#i-copo" /></svg><div><b>Refrigerante e água inclusos</b><span>não será servida bebida alcoólica</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8 · Sugestão de traje -->
+    <section class="cena traje" id="traje">
+      <img class="solto petalas" data-vel="-0.35" style="--x: 62%; --y: -4%; --w: 42%;" src="assets/img/aquarelas/petalas.webp" alt="" loading="lazy" />
+      <img class="traje-arte revela" src="assets/img/aquarelas/traje.webp" alt="Aquarela de um grupo de convidados em esporte fino de verão: vestidos midi leves, calças de linho e camisas" loading="lazy" />
+      <h2 class="titulo revela" data-caminho>Sugestão de traje</h2>
+      <p class="subtitulo revela">esporte fino de verão</p>
+      <p class="texto revela">Será um dia de verão, então pensamos em algo leve e elegante, para que todos fiquem à vontade e confortáveis.</p>
+      <div class="traje-colunas revela">
+        <p><strong>Para elas</strong><br />vestidos midi, tecidos leves e fluidos.</p>
+        <p><strong>Para eles</strong><br />calça social ou de linho e camisa; blazer opcional, gravata dispensável.</p>
+      </div>
+    </section>
+
+    <!-- 9 · Presentes (a configurar) -->
+    <section class="cena presentes" id="presentes">
+      <h2 class="titulo revela" data-caminho>Presentes</h2>
+      <p class="texto revela">Sua presença é o nosso maior presente.<br />Se quiser nos presentear, em breve deixaremos as opções aqui.</p>
+      <a class="botao revela" href="#confirmar">Confirmar presença</a>
+    </section>
+
+    <div class="banco-nuvens espelho" aria-hidden="true"><img data-vel="0.1" src="assets/img/aquarelas/faixa-nuvens.webp" alt="" loading="lazy" /></div>
+
+    <!-- 10 · Até lá: foto de encerramento e o resumo de tudo numa dobra só -->
+    <section class="cena ate-la" id="ate-la">
+      <div class="final-foto revela">
+        <picture>
+          <source srcset="assets/img/fotos/final.webp" type="image/webp" />
+          <img src="assets/img/fotos/final.jpg" alt="Jaqueline e Guilherme de costas, de mãos dadas, olhando o jardim" loading="lazy" />
+        </picture>
+        <div class="voo voo-final" aria-hidden="true">
+          <img class="passaro p1" src="assets/img/aquarelas/passaro-1.webp" alt="" />
+          <img class="passaro p2" src="assets/img/aquarelas/passaro-2.webp" alt="" />
+        </div>
+      </div>
+      <p class="poema revela">Vamos <strong>celebrar o amor</strong>.<br />Esperamos você!</p>
+
+      <div class="card resumo revela" aria-label="Resumo do convite">
+        <div class="resumo-cabeca">
+          <span>Domingo</span>
+          <b>21 · fevereiro · 2027</b>
+        </div>
+        <ul class="linhas">
+          <li><svg class="ic"><use href="#i-igreja" /></svg><div><span class="rotulo">Cerimônia · 10h00</span><b>Igreja Adventista do Sétimo Dia Água Verde</b><span>R. João Antônio Xavier, 718 · Água Verde</span>
+            <a class="link-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Igreja+Adventista+do+S%C3%A9timo+Dia+%C3%81gua+Verde%2C+R.+Jo%C3%A3o+Ant%C3%B4nio+Xavier%2C+718%2C+Curitiba">ver no mapa</a></div></li>
+          <li><svg class="ic"><use href="#i-taca" /></svg><div><span class="rotulo">Recepção · logo após, até 16h</span><b>Restaurante Dom Antônio</b><span>Santa Felicidade · por adesão, R$ 115 por pessoa</span>
+            <a class="link-mapa" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante+Dom+Ant%C3%B4nio%2C+Santa+Felicidade%2C+Curitiba">ver no mapa</a></div></li>
+          <li><svg class="ic"><use href="#i-cabide" /></svg><div><span class="rotulo">Traje</span><b>Esporte fino de verão</b></div></li>
+        </ul>
+        <div class="resumo-pe">
+          <p><svg class="ic"><use href="#i-calendario" /></svg> Confirme até <b>24 de janeiro</b></p>
+          <a class="botao" href="#confirmar">Confirmar presença</a>
+        </div>
+      </div>
+
+      <p class="assinatura revela">Com amor,</p>
+      <p class="assinatura-nomes revela">Jaqueline <em class="amp">&amp;</em> Guilherme</p>
+    </section>
+
+    <!-- 11 · Confirmação de presença (simples, sem efeitos) -->
+    <section class="confirmar" id="confirmar">
+      <div class="form-card">
+      <div class="form-cabeca">
+        <h2 class="titulo">Confirmar presença</h2>
+        <p class="prazo-pilula"><svg class="ic"><use href="#i-calendario" /></svg> até <b>24 de janeiro de 2027</b></p>
+        <p class="prazo-nota">Precisamos dessa data para reservar o restaurante.<br /><strong>Depois dela, não será possível confirmar.</strong></p>
+      </div>
+
+      <form id="rsvp" novalidate>
+        <label class="campo campo-qtd">
+          <span>Quantas pessoas você vai confirmar?</span>
+          <select name="quantidade" id="quantidade" required>
+            <option value="1">1 pessoa</option>
+            <option value="2">2 pessoas</option>
+            <option value="3">3 pessoas</option>
+            <option value="4">4 pessoas</option>
+            <option value="5">5 pessoas</option>
+            <option value="6">6 pessoas</option>
+            <option value="7">7 pessoas</option>
+            <option value="8">8 pessoas</option>
+          </select>
+        </label>
+        <div id="pessoas"></div>
+        <p class="erro" id="erro" role="alert" hidden></p>
+        <button class="botao" type="submit" id="enviar">Enviar confirmação</button>
+      </form>
+      </div>
+
+      <div class="enviado" id="enviado" hidden>
+        <p class="enviado-titulo">Presença confirmada!</p>
+        <p>Que alegria ter você com a gente.<br />Até o dia 21 de fevereiro.</p>
+      </div>
+      <div class="encerrado" id="encerrado" hidden>
+        <p class="enviado-titulo">Confirmações encerradas</p>
+        <p>O prazo para confirmar presença terminou em 24 de janeiro de 2027.</p>
+      </div>
+
+      <template id="modelo-pessoa">
+        <fieldset class="pessoa">
+          <legend>Pessoa <span class="n"></span></legend>
+          <label class="campo"><span>Nome completo</span><input name="nome" autocomplete="name" required /></label>
+          <label class="campo"><span>Telefone (WhatsApp) <em class="opcional">opcional</em></span><input name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(41) 99999-9999" /></label>
+          <div class="campo-duplo">
+            <label class="campo"><span>Idade</span><input name="idade" type="number" min="0" max="120" inputmode="numeric" required /></label>
+            <label class="campo"><span>Sexo</span>
+              <select name="sexo" required><option value="">Selecione</option><option>Feminino</option><option>Masculino</option></select>
+            </label>
+          </div>
+          <div class="escolha">
+            <span>Vai à cerimônia?</span>
+            <label><input type="radio" name="cerimonia" value="Sim" required /> Sim</label>
+            <label><input type="radio" name="cerimonia" value="Não" /> Não</label>
+          </div>
+          <div class="escolha">
+            <span>Vai à recepção?</span>
+            <label><input type="radio" name="recepcao" value="Sim" required /> Sim</label>
+            <label><input type="radio" name="recepcao" value="Não" /> Não</label>
+          </div>
+        </fieldset>
+      </template>
+    </section>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
